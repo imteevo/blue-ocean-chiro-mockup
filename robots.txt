@@ -1,0 +1,4 @@
+User-agent: *
+Disallow: /
+
+# Preview mockup — do not index. Remove this disallow and the noindex meta before launching on the live domain.

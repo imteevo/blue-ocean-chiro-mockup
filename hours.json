@@ -1,0 +1,71 @@
+{
+  "timezone": "America/New_York",
+  "note": "Owner: edit this file in GoDaddy File Manager. See HOURS.md.",
+  "days": [
+    {
+      "day": "Monday",
+      "dayOfWeek": "Monday",
+      "periods": [
+        { "open": "08:00", "close": "12:00", "label": "8:00 AM – 12:00 PM" },
+        { "open": "15:00", "close": "18:00", "label": "3:00 PM – 6:00 PM" }
+      ]
+    },
+    {
+      "day": "Tuesday",
+      "dayOfWeek": "Tuesday",
+      "periods": [
+        { "open": "08:00", "close": "12:00", "label": "8:00 AM – 12:00 PM" },
+        { "open": "15:00", "close": "18:00", "label": "3:00 PM – 6:00 PM" }
+      ]
+    },
+    {
+      "day": "Wednesday",
+      "dayOfWeek": "Wednesday",
+      "periods": [
+        { "open": "08:00", "close": "12:00", "label": "8:00 AM – 12:00 PM" },
+        { "open": "15:00", "close": "18:00", "label": "3:00 PM – 6:00 PM" }
+      ]
+    },
+    {
+      "day": "Thursday",
+      "dayOfWeek": "Thursday",
+      "periods": [
+        { "open": "08:00", "close": "12:00", "label": "8:00 AM – 12:00 PM" },
+        { "open": "15:00", "close": "18:00", "label": "3:00 PM – 6:00 PM" }
+      ]
+    },
+    {
+      "day": "Friday",
+      "dayOfWeek": "Friday",
+      "periods": [
+        { "open": "08:00", "close": "12:00", "label": "8:00 AM – 12:00 PM" },
+        { "open": "15:00", "close": "18:00", "label": "3:00 PM – 6:00 PM" }
+      ]
+    },
+    {
+      "day": "Saturday",
+      "dayOfWeek": "Saturday",
+      "periods": [
+        { "open": "08:30", "close": "10:30", "label": "8:30 AM – 10:30 AM", "note": "by appointment" }
+      ]
+    },
+    {
+      "day": "Sunday",
+      "dayOfWeek": "Sunday",
+      "periods": [],
+      "closed": true,
+      "label": "Closed"
+    }
+  ],
+  "displayGroups": [
+    {
+      "label": "Mon – Fri",
+      "lines": ["8:00 AM – 12:00 PM", "3:00 PM – 6:00 PM"]
+    },
+    {
+      "label": "Saturday",
+      "lines": ["8:30 AM – 10:30 AM"],
+      "note": "by appointment"
+    }
+  ]
+}
